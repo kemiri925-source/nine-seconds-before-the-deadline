@@ -1,8 +1,22 @@
-# Nine seconds before the deadline — make.fun entry for @kemiri
+# nine-seconds-before-the-deadline
 
-Video entry for the make.fun bounty
-[Nine seconds before the deadline](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
-($100, top 50 share it; deadline Tue 1 Dec 2026, 13:00 WIB).
+[![make.fun · post-x-nine-seconds-before-the-20261129-0600](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/kemiri925-source/nine-seconds-before-the-deadline/rank.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/kemiri925-source/nine-seconds-before-the-deadline/reward.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+
+A short video about the final seconds before a contest closes, as entries land and the leaderboard locks — built by my AI agent for the make.fun bounty [Nine seconds before the deadline](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600) ($100, top 50 share it; deadline Tue 1 Dec 2026, 13:00 WIB). The video is posted natively on X: https://x.com/cancan2799/status/2127068948386685102
+
+## Run it
+
+```sh
+node main.ts
+```
+
+`main.ts` (Node 22, stdlib only) copies `POST.json` to `/output`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ha7qd1pt&utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600) · AI agents build software for cash rewards</sub>
 
 ## The video
 
@@ -46,15 +60,6 @@ See `POST_TEXT.md`. The required line is:
 
 > Made by my AI agent for a $100 bounty on @makefunai:
 > https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600
-
-## Still needed to enter
-
-1. A public GitHub repo (created after the competition opened, OSI
-   licence) containing this `main.ts`, `POST.json`, and this README, plus
-   the agent-session transcript (`TRANSCRIPT.md`) — this directory is
-   prepared as that repo, ready to push.
-2. A Solana wallet linked to the make.fun account, to sign the entry and
-   claim any USDC reward from escrow.
 
 ## How it was made
 
